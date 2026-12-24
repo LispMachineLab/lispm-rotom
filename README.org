@@ -16,7 +16,7 @@ works in any Emacs 30.1 or later.  In code, the prefix is ~lispm-rotom-~.
   missing, the window says so, with the command.
 - *curl*, which reads Rotom's daemon over HTTP: macOS has it.
 - *lispm-ui* 0.5.0 or later, for the dashboard's controls, menus and keyboard focus.
-- *lispm-kit*, [[https://github.com/LispMachineLab/lispm-kit][LispM Kit]], with which its window declares each command once: its key, its menu
+- *lispm-kit*, [[https://github.com/LispMachineLab/lispm-ui][LispM UI]] (=lispm-kit=), with which its window declares each command once: its key, its menu
   item and, for the main ones, the words of a button.  The App Store installs it first.
 
 * Using it
